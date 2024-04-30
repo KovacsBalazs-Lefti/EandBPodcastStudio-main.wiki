@@ -30,12 +30,22 @@
 - **emelet**: a felhasználó emeletét rögzíti
 - **ajto**: a felhasználó ajtaját rögzíti
 
-# foglalas tabla
-- **ajto**: a felhasználó ajtaját rögzíti
-- **ajto**: a felhasználó ajtaját rögzíti
-- **ajto**: a felhasználó ajtaját rögzíti
-- **ajto**: a felhasználó ajtaját rögzíti
-- **ajto**: a felhasználó ajtaját rögzíti
+## foglalas tabla
+- **foglalasid**: a foglalások tábla elsődleges kulcsa,
+- **user_felhasznaloid*: a felhasználó ajtaját rögzíti
+- **szolgaltatasnev**: a foglaláskor igénybevett szolgáltatás nevét rögzíti
+- **letszam**: a foglaláskor érkező fők számát rögzíti
+- **foglalaskezdete**: a felhasználó foglaláshoz kapcsolódó részvételi időpontját rögzíti
+- **foglalashossza**: a felhasználó foglaláson való tartozkodási idejét rögzíti
+- **megjegyzés**: egyéb igények rögzítése
+
+## Szolgaltatasok tábla
+- **szolgaltatasid**: a szolgáltatások azonosítója
+- **szolgaltatasnev**: a szolgaltatasok nevét rögzíti
+- **leiras**: a szolgáltatás tartalmát rögzíti,
+- **ar**: a szolgáltatás árát rögzíti
+-
+
 
 
 
